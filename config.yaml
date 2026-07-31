@@ -1,0 +1,34 @@
+esr:
+  base_url: "https://apps.fas.usda.gov/OpenData/api/esr"
+  commodities:
+    corn:
+      code: 401
+      name: "Corn"
+    soybeans:
+      code: 801
+      name: "Soybeans"
+
+psd:
+  base_url: "https://apps.fas.usda.gov/OpenData/api/psd"
+  exports_attribute_id: 20
+  commodities:
+    corn:
+      code: "0440000"
+      name: "Corn"
+    soybeans:
+      code: "2222000"
+      name: "Soybeans"
+
+backfill:
+  marketing_years: 6
+
+poller:
+  poll_interval_seconds: 60
+  max_attempts: 25
+
+aggregate_country_patterns:
+  - "TOTAL"
+  - "UNKNOWN"
+  - "OPTIONAL ORIGIN"
+  - "EXPORTERS FOR OWN ACCOUNT"
+  - "WORLD TOTAL"
